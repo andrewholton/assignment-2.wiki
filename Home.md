@@ -1,29 +1,14 @@
-Jonathan Kurman
-Andy Holton
-Glen Jiang
-Dylan Tan
-Jason Novanto
- 
-The Pythons Group Proposal: White Hat Hackers 
-        	For our group report, we have decided to research a few different white hat hackers. A white hat hacker is a computer security specialist who breaks into protected systems and networks to test and assess their security. White hat hackers use their skills to improve security by exposing vulnerabilities before malicious hackers (known as black hat hackers) can detect and exploit them. Quite often, white hat hackers are former black hat hackers. Some hackers, such as Kevin Mitnick, were apprehended by federal agents as black hat hackers, and now run security consultant companies.
-Regardless of how these individuals became white hat hackers, we will be examining what they do, and how they improve the security of data and information systems. We will look at what techniques they use to hack systems, and how they decide what to exploit. The hackers we will be covering are Linus Torvalds, Tim
-Berners-Lee, Kevin Mitnick and Tsutomu Shimomura, and, the most currently well-known hacker, Julian Assange. We will also be discussing the ethicality of the hacker group Anonymous, and whether they should be considered a white hat hacking group or a black hat hacking group.
+Andrew Holton
+Assignment 2
+Professor Matthew L. Levy
+11/17/2015
 
+Let’s Encrypt: An Open Source, Collaborative Project
 
+	Let’s Encrypt is an open source collaborative project aimed at increasing internet browsing security. Let’s Encrypt will act as an automated trusted certificate generator that will eliminate all human interaction with the certificates. This is a huge step in increasing internet security. The way browsing works is quite primitive, and there have not been many changes to the way that our browsers will trust a connection between our machines and a domain on the internet. Currently, when we type in a URL, our browser looks for a trusted certificate provided by one of many organizations that certify the site as safe to connect to. Once the browser sees the certificate, the connection will continue. The problem with certificates in their current form is that hackers from anywhere in the world can create their own certificates, or manipulate current certificates, to make the browser think that the site is safe, when in fact the site is not safe. When we connect to a site that is not safe, we open our private information up to anyone or any program looking for it on that domain, such as mal-ware, spy-ware, and even ad-ware. Let’s Encrypt eliminates all human interaction with certificate production and maintenance by acting as a middle-man between user and domain, thus getting rid of these fake certificates that trick our computers into a death trap. The middle-man is actually an HTTPS server that handles the certificates via encryption much similar to an encrypted message using public and private keys.
 
-You should prepare a professional-style report on your project with maximum length of 15 pages (10 pt font or larger, one or two columns, 1 inch margins, single or double spaced — more is not better). NOTE: A professional-looking and fully working application can substitute for the report. 
+	Let’s Encrypt has many big name sponsors, which is not surprising at all. Internet security is such a big issue in how we communicate today and it can be more challenging to move forward with new innovations when security is always at risk. Platinum sponsors of Let’s Encrypt are Mozilla, Akamai, Cisco, and EFF. The gold sponsors are The Internet Society and IdenTrust. Silver sponsors are Automattic, American Library Association, Shopify, and Cyon. The people who participate in the project are knowledgeable people that can answer common questions, server side and client side programmers, and even writers. Anyone can contribute to this project in their own way.
 
-Your report should introduce and motivate the problem your project addresses, describe related work in the area, discuss the elements of your solution, and present results that measure the behavior, performance, or functionality of your system (with comparisons to other related systems as appropriate.)
+	Let’s Encrypt is a non-profit, and they do have a few employees that review code before putting it into the master code base. Contributing coders will commit their codes, bug fixes, and/or patches to Let’s Encrypt’s GitHub account where it will be reviewed and possibly be implemented by employees. The code of conduct is unwritten, but common sense and being as polite to other users on the forums is quite apparent amongst community members.
 
-introduce and motivate the problem your project addresses
-
-
-describe related work in the area
-
-
-
-discuss the elements of your solution
-
-
-present results that measure the behavior, performance, or functionality of your system
-
+	Let’s Encrypt has divided up their structure into 5 categories of participation, community, code, server-side, client side, and protocol. To get involved in coding, one must pick a category that they can best contribute to, server side or client side, and join the mailing list where projects can be obtained and official communication within the coding part of the community can begin. The community provides forums where outsiders can ask questions and receive answers, and the protocol provides answers to questions and information on how the HTTPS server works with ACME, or Automated Certificate Management Environment.
